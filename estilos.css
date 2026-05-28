@@ -1,0 +1,373 @@
+
+
+body{
+background-color: rgb(255, 255, 255);
+padding: 0;
+margin: 0%;
+font-family: Arial, Helvetica, sans-serif;
+
+}
+/*franja gris de publicidad al iniciar pagina*/
+header{
+background-color: rgb(124, 124, 124);
+text-align: initial;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: 20px;
+padding: 1px;
+border: none;
+ }
+
+/*es  la caja del menu de las paginas con banner, la caja de los botones*/
+.menu-nav{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+/*este es el menu d elas paginas sin banner*/
+.menu-nav.normal {
+ position: static;
+
+}
+ /*el menu, o la lista de botones inicio, iniciar sesion etc*/
+.menu-nav ul{
+list-style: none;     /* Quita los bolitos */ 
+
+padding: 10px  20px;            /* Quita el espacio extra a la izquierda o pone*/
+display: flex;          /* Esto Pone los elementos en horizontal */
+align-items: center;      /*para que separe los btones unos de otros*/
+gap: 20px;                     /* Deja espacio entre cada botón */
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   }
+
+   /*el espacio entre los bototnes para que unos queden a la derecha y otros a la izquierda de la pagina*/
+.spacer{
+    flex: 30px;
+}
+
+
+
+   /*este contenedor es para las carateristicas de los botones del menu*/
+.menu-nav ul a{
+
+text-decoration: none;     /* para quitar subrayado*/
+background-color: rgba(61, 63, 63, 0.61);   /* color del fondo del boton*/
+color: rgb(8, 8, 8)  ;  /*color del texto*/
+    display: inline-block;    /* Permite que el botón tenga cuerpo y forma */
+ padding: 8px 20px; /* ¡Añade esto para que el botón tenga forma! */
+border-radius: 5px;
+border-style: groove;
+font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+
+
+
+}
+
+
+/*boton regsitro carateristicas, se debe describir 
+la ruta completa .main-nav ul etc, donde esta el boton especifico*/
+.menu-nav ul li a.btn-registro{
+background-color: rgb(146, 35, 35); /* Rojo */
+    color: rgb(255, 253, 253);                       /* El texto en blanco resalta mejor sobre rojo */
+    border-style: groove;               /* El efecto de relieve que te gustó */
+}
+/*imagen del banner*/
+.banner{
+    width: 100%;
+    height: 50vh;
+    margin: 0%;
+    background-image: url('../Img/bannerInicio.jpg');
+    background-size: cover;      /* Esto estira la imagen de lado a lado */
+    background-position: center; /* Centra la foto */
+    background-repeat: no-repeat;
+    position: relative;
+}
+.banner-catalogo{
+position :relative;
+width: 100%;
+height: 60vh;
+background-image: url(../Img/bannerCatalogo.jpg);
+background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.banner-text-catalogo{
+font-family: 'Dancing Script', cursive;
+font-size: 50px;
+
+}
+.btn-whatsapp{
+
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 55px;
+    height: 55px;
+    background-color: #25D366;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+}
+
+.btn-whatsapp img{
+    width: 30px;
+    height: 30px;
+}
+.boton-carrito {
+    position: fixed;       /* Se queda fijo al bajar la página */
+    top: 20px;             /* Distancia desde arriba */
+    right: 20px;           /* Distancia desde la derecha */
+    width: 55px;           /* Tamaño circular del botón */
+    height: 55px;
+    background-color: #000; /* Color negro (cámbialo si prefieres otro) */
+    border-radius: 50%;    /* Lo hace un círculo perfecto */
+    display: flex;         /* Centra la imagen del carrito */
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3); /* Sombra para que resalte */
+    z-index: 1000;         /* Asegura que esté por encima de todo */
+}
+
+.boton-carrito img {
+    width: 28px;           /* Tamaño de la imagen dentro del botón */
+    height: auto;
+}
+
+
+/*contenedor padre para el login, se divide en 2 para imagen y para formulario*/
+.login-container {
+
+/*
+    display: flex;
+  width: 100vw;
+  height: 100vh; */ /* Para que ocupe todo el alto de la pantalla */
+
+    width: 100%;       /* Ocupa todo el ancho disponible */
+    height: 90vh;      /* O el alto que desees */
+    margin-left: 0;    /* Lo pega a la izquierda */
+    padding-left: 0;   /* Quita cualquier espacio interno izquierdo */
+ 
+  display: flex; /* Alinea los hijos en horizontal */
+  justify-content: center; /* Los centra en la pantalla */
+  align-items: stretch; /* Hace que ambos tengan la misma altura */
+  
+  margin: 50px auto; /* Centra el bloque entero */
+gap: 100px; /* Crea espacio uniforme entre cada elemento */
+
+}
+
+/*seccion izquierda de la pagina*/
+.img-login{  
+  height: 100%;   /* Para que llegue de arriba a abajo */
+    margin: 0%;
+    border-radius: 0 60px 60px 0;   /*para ponerle solo borde a las esquinas izquierda*/
+
+background-color: #ffffff;
+flex: 1;              /* Ocupa la mitad del espacio */
+background-image: url(../Img/imagenparaLogin.jpg);
+background-size: cover;      /* Esto estira la imagen de lado a lado */
+    background-position: center; /* Centra la foto */
+    font-family: 'Segoe UI', 'Arial Black', 'Impact', sans-serif;   
+    
+    font-size: 44px;
+    color: #ffffff;
+display: flex;
+flex-direction: column;
+  justify-content: space-between; /* Empuja el primer elemento arriba y el último abajo */
+  padding: 20px; /* Espacio para que el texto no toque los bordes */
+}
+
+/*para el estilo de la frase bienvenidos, que esta sobre la imagen*/
+.img-login p {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.6);
+}
+.footerTienda{
+text-align: center; /* Centrar el link horizontalmente */
+  font-weight: bold;  /*estp es para resaltar las letras como una franja*/
+  background-color: rgba(0, 0, 0, 0.3);
+
+}
+
+.formulario-login{
+   /* display: flex;
+background-color: #25D366;
+height: 300px;
+width: 400px;
+
+/*
+ flex: 1; /* Toma la otra mitad del espacio */
+   /* Color gris de fondo del diseño */
+ /*
+ color: #f5f5f5;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;   */
+
+flex: 1;              /* Ocupa el resto del espacio */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 40px;
+
+}
+.login-box {
+  width: 100%;
+  max-width: 350px; /* Esto evita que el login se vea gigante */
+  background: rgb(170, 168, 168);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* Sombrita para que resalte */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;   /*alinearlos al centro*/
+  text-align: center;
+
+}
+
+/*formualrio registrarse*/
+
+/*estilo para la casilla de fecha nacimiento*/
+input[type="date"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.formulario-registro {
+    /* Color de fondo del formulario */
+    background-color: aqua;
+
+    /* centrar el conetenido */
+    display: flex ;
+   justify-content: center;
+  
+    /* Posición absoluta del formulario */
+    position: absolute;
+    /* Posición del formulario en el centro de la página */
+    top: 50%;
+    left: 50%;
+    /* Ajuste de posición del formulario para que esté exactamente en el centro */
+    transform: translate(-50%, -50%);
+    /* Ancho del formulario */
+    width: 50%;
+    /* Ancho máximo del formulario */
+    max-width: 400px;
+    /* Espaciado interno del formulario */
+    padding: 20px;
+    /* Color de fondo del formulario */
+    background-color: #dddbdb;
+    /* Redondeo de las esquinas del formulario */
+    border-radius: 4px;
+    /* Sombreado alrededor del formulario */
+    box-shadow: 0 0 10px rgba(153, 147, 131, 0.664);
+}
+
+/*estilos  para el boton de registro*/
+.formulario-registro button[type="submit"]{
+  background-color: #8a372d;
+color: #e9e4e4;
+font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+
+}
+
+
+.body-registro{
+background-color: #6356552a;
+
+}
+ 
+/*productos del catalogo*/
+.productos{
+
+    
+    display: flex;    /* este se usa siempre para poner elemento uno al lado de otro*/
+    padding: 50px ;   
+    margin-top: 60px;
+    gap: 70px;                 /* gap se usa en el contenedor padre para poner espacios entre todos los productos o elemnto
+dentro de el en este caso espacio entre cada prodcuto*/
+  flex-wrap: wrap;                    /* <--- ESTO permite que los productos bajen a la siguiente fila */                            /* Ajusta el espacio para que quepan 3 */
+    justify-content: center;                  /* Centra el grupo de productos en la pantalla */
+}
+
+
+/*para la seccion de compras para las imagenes y los detalles de compra etc*/
+.contenedor-producto {
+    display: flex;
+    justify-content: center; /* Centra el contenido */
+    gap: 40px;               /* Espacio entre fotos e info */
+    padding: 50px;
+    background-color: white;
+}
+
+/* Sección de Fotos */
+.galeria {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 400px;
+
+}
+
+.foto-grande {
+    width: 100%;
+    height: 200px;
+    background-image: url('../img/chaquetaDamanegra.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.miniaturas {
+    width: 80px;
+    height:80px;
+    display: flex;
+    gap: 10px;
+    background-image: url(../Img/chaqueta-negra-dama2.jpg);
+    background-size: cover;
+    background-position: center;;
+}
+
+.miniaturas img {
+    width: 80px; /* Tamaño de las fotos pequeñas */
+    height: 80px;
+     display: flex;
+    gap: 10px;
+    background-image: url(../Img/chaqueta-dama3.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+/* Sección de Texto */
+.detalles {
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn-carrito, .btn-comprar {
+    padding: 10px;
+    cursor: pointer;
+    border: 1px solid black;
+}
+
+.btn-comprar {
+    background-color: black;
+    color: white;
+}
