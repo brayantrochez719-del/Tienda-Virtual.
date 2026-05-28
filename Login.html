@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Virtual</title>
+    <link rel="stylesheet" href="../Css/estilos.css">  <!--se usa ../ para indicar que 
+    se debe salir de la carpeta html y entrar en otra en este caso en la carpete Css y 
+    luego al archivo estilos.css, para que quede bien enlazado de lo contrario no funciona-->
+</head>
+
+<body>
+    
+<header>
+    <div class="top-bar">
+    <p>¡Envío gratis en compras mayores a $150.000!</p>
+  </div>
+    
+</header>
+<!--menu navegacion-->
+<nav class="menu-nav normal">
+        <ul>
+           <li><a href="Index.html">Inicio</a> </li>
+        <li><a href="Catalogo.html">Catalogo</a></li>
+       <li><a href="Compras.html">Copmpras</a></li>
+
+       <li class="spacer"></li>
+
+       <li><a href="Login.html">Login</a></li>
+      <li><a href="Registrarse.html" class="btn-registro">Registrarse</a></li>
+        </ul>
+    </nav>
+
+    <!--boton a whatsapp se hace con un link-->
+<a href="https://wa.me/573215741559" class="btn-whatsapp" target="_blank">
+    <img src="../Img/whatsapp.png" alt="WhatsApp">
+</a>
+
+
+<!--contenedor padre para el login, se divide en 2 para imagen y para formulario-->
+<div class="login-container">
+
+      <div class="img-login">
+          <p>Bienvenido!!!</p>
+
+              <footer class="footerTienda"> www.tienda.com</footer>
+</div>
+
+    <div class="formulario-login">
+
+        <div class="login-box">
+            
+       <form action="text">
+        <h2>Inicio de Sesion</h2>
+          <input type="text" placeholder="Email/Usuario"><br>
+<br>
+         <input type="password" placeholder="Contraseña"> <br>
+         <br>
+         <br>
+           <button type="submit"  style="color: #070707; background-color: brown; height: 30px; width: 100px; border-radius: 10px;">Ingresar</button> <br>
+           <br>
+           <br>
+           <a href="Registrarse.html" style="text-decoration: none; color: rgb(0, 0, 0);" >O Registrate</a>  <br>
+           <br>
+           <a href="" style="text-decoration: none;color: #070707;" >¿Olvidaste tu contraseña?</a> <br>
+            </div>
+
+</form>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+</body>
